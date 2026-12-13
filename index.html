@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI智能学习助手</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  padding: 20px;
+  text-align: center;
+}
+.container {
+  max-width: 600px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+}
+h1 { color: #2563eb; }
+textarea {
+  width: 95%;
+  height: 130px;
+  padding: 10px;
+  font-size: 16px;
+}
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 10px;
+  font-size: 17px;
+}
+#answer {
+  white-space: pre-wrap;
+  text-align: left;
+  line-height: 1.7;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>🤖 AI智能学习助手</h1>
+<p>欢迎使用你的第一个人工智能学习项目！</p>
+
+<textarea id="question" placeholder="请输入你的学习问题..."></textarea>
+<br><br>
+<button onclick="answer()">开始回答</button>
+
+<h3>回答结果</h3>
+<div id="answer">等待输入问题...</div>
+</div>
+
+<script>
+function answer() {
+  const q = document.getElementById("question").value.trim();
+  const result = document.getElementById("answer");
+
+  if (!q) {
+    result.innerText = "请先输入一个问题！";
+    return;
+  }
+
+  result.innerText =
+    "你的问题是：" + q +
+    "\n\n这是AI学习助手的演示版本。" +
+    "\n目前还没有连接真正的AI模型。" +
+    "\n后续我们会为它接入人工智能接口。";
+}
+</script>
+</body>
+</html>
